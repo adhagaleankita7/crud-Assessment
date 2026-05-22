@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Ankita",
+      "email": "ankita@gmail.com",
+      "course": "Full Stack",
+      "mobile": "9156331018",
+      "status": "Active",
+      "fees": "40000",
+      "joiningDate": "2026-02-12"
+    },
+    {
+      "id": 2,
+      "name": "Deu",
+      "email": "deu@gmail.com",
+      "course": "React JS",
+      "mobile": "9876501234",
+      "status": "Inactive",
+      "fees": "35000",
+      "joiningDate": "2026-02-15"
+    },
+    {
+      "id": 3,
+      "name": "tanvi",
+      "email": "Tanvi@gmail.com",
+      "course": "Python",
+      "mobile": "9988776655",
+      "status": "Active",
+      "fees": "22000",
+      "joiningDate": "2026-02-18"
+    },
+    {
+      "id": 4,
+      "name": "trupti",
+      "email": "trupti@gmail.com",
+      "course": "Java",
+      "mobile": "9123456780",
+      "status": "Active",
+      "fees": "30000",
+      "joiningDate": "2026-02-20"
+    }
+  ]
+}
